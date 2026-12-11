@@ -31,9 +31,16 @@ DECLARE
 
 
 BEGIN
-  FOR dep in (select salaire into v_salaire from employes where deptno = 30) THEN
-    
+  FOR dep in (select salaire from employes where deptno = 30)
+  LOOP
+    v_sum := v_sum + dep.salaire;
+    IF v_max < dep.salaire THEN
+      v_max := dep.salaire;
+    END IF;
+    v_counter := v_counter + 1;
+  END LOOP;
 
+  v_moyen := v_sum / v_counter;
 
   DBMS_OUTPUT.PUT_LINE('sum: ' || v_sum);
   DBMS_OUTPUT.PUT_LINE('moyen: ' || v_moyen);
