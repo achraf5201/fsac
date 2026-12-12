@@ -1,0 +1,96 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "WZ2VlcYZCdJ_NHr4cdWTx",
+      "type": "line",
+      "x": -647.4741973876953,
+      "y": -5246.698963006338,
+      "width": 3.671630859375,
+      "height": 7431.660541375479,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 832782343,
+      "version": 674,
+      "versionNonce": 1169235623,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797076830799,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.671630859375,
+          7431.660541375479
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gNzNz7XG3oNevpiHhCfDI",
+      "type": "text",
+      "x": -620.2986555185576,
+      "y": -5227.94670599675,
+      "width": 1037.863687097356,
+      "height": 1512.724662780763,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a3",
+      "roundness": null,
+      "seed": 1915950823,
+      "version": 2669,
+      "versionNonce": 1894521127,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797077910671,
+      "link": null,
+      "locked": false,
+      "text": "ex1:\n\n    1- charge de chaque activite:\n    \n    => formula: [charge d'activite = ratio * charge de h conception ratio = 50% => 50 * 80 / 100 = 40\n    b- tests ratio = 25% => 25 * 80 / 100 = 20\n    chh total:\n    total:\n    total = coding + conception + test + documentation + deploiement = 80 + 40 + 20 + 8 + 4 = 152 j-h\n\nex2:\n\n1- calculer la charge totale de codage:\n    => formula: charge = nombre de programmes * charge unitaire\n    programmes de saisie = 4 * 2 = 8 j-h\n    programmes de consultation = 3 * 5 = 15 j-h\n    programmes de calcul = 2 * 10 = 20 j-h\n\n    total = 8 + 15 + 20 = 43 j-h\n\n2- la charge total:\n    \n    charge de codage = 50 * 43 / 100 = 21.5 j-h\n    charge de test = 30 * 43 / 100 =  12.9 j-h\n    total = 43 + 21.5 + 12.9 = 77.4 j-h\n\nex3:\n\n1- charge total de codage:\n    programme simple = 5 * 2 = 10 j-h\n    programme moyen = 4 * 5 = 20 j-h\n    programme complexe = 2 * 10 = 20 j-h\n    charge de codage = 10 + 20 + 20 = 50\n2- charge de conception:\n    charge de conception = 50 * 50 / 100 = 25 j-h\n    charge de test = 30 * 50 / 100 = 15 j-h\n    charge de documentation = 10 * 50 / 100 = 5 j-h\n3- charge total:\n    total = 50 + 25 + 15 + 5 = 95 j-h\n4- converte j-h -> m-h:\n    1 m-h = 20 j-h\n    ? m-h = 95 j-h => 95/20 = 4.75 m-h\n5- regle racine carree:\n    N = 4.75 => sqrt(N) = 2.18\n    a- nombre max d'informatitiens recommande:\n        N = 4.75\n        sqrt(N) = 2.18 = 2 informatitiens\n    b- duree min recommandee du projet:\n        2.18 = 2.18 mois\n6. Quel risque si on augmente fortement le nombre d'informaticiens pour terminer beaucoup plus vite ?:\n\n    Le risque est d'avoir des difficultés de coordination entre les informaticiens.\n\n    Plus le nombre de personnes augmente sur une durée très courte, plus il devient difficile de les coordonner.\nCela peut provoquer des problèmes de communication et mettre le projet en échec.\n\n\n\n\n\n\n\n",
+      "fontSize": 19.20920206705731,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "ex1:\n\n    1- charge de chaque activite:\n    \n    => formula: [charge d'activite = ratio * charge de h conception ratio = 50% => 50 * 80 / 100 = 40\n    b- tests ratio = 25% => 25 * 80 / 100 = 20\n    chh total:\n    total:\n    total = coding + conception + test + documentation + deploiement = 80 + 40 + 20 + 8 + 4 = 152 j-h\n\nex2:\n\n1- calculer la charge totale de codage:\n    => formula: charge = nombre de programmes * charge unitaire\n    programmes de saisie = 4 * 2 = 8 j-h\n    programmes de consultation = 3 * 5 = 15 j-h\n    programmes de calcul = 2 * 10 = 20 j-h\n\n    total = 8 + 15 + 20 = 43 j-h\n\n2- la charge total:\n    \n    charge de codage = 50 * 43 / 100 = 21.5 j-h\n    charge de test = 30 * 43 / 100 =  12.9 j-h\n    total = 43 + 21.5 + 12.9 = 77.4 j-h\n\nex3:\n\n1- charge total de codage:\n    programme simple = 5 * 2 = 10 j-h\n    programme moyen = 4 * 5 = 20 j-h\n    programme complexe = 2 * 10 = 20 j-h\n    charge de codage = 10 + 20 + 20 = 50\n2- charge de conception:\n    charge de conception = 50 * 50 / 100 = 25 j-h\n    charge de test = 30 * 50 / 100 = 15 j-h\n    charge de documentation = 10 * 50 / 100 = 5 j-h\n3- charge total:\n    total = 50 + 25 + 15 + 5 = 95 j-h\n4- converte j-h -> m-h:\n    1 m-h = 20 j-h\n    ? m-h = 95 j-h => 95/20 = 4.75 m-h\n5- regle racine carree:\n    N = 4.75 => sqrt(N) = 2.18\n    a- nombre max d'informatitiens recommande:\n        N = 4.75\n        sqrt(N) = 2.18 = 2 informatitiens\n    b- duree min recommandee du projet:\n        2.18 = 2.18 mois\n6. Quel risque si on augmente fortement le nombre d'informaticiens pour terminer beaucoup plus vite ?:\n\n    Le risque est d'avoir des difficultés de coordination entre les informaticiens.\n\n    Plus le nombre de personnes augmente sur une durée très courte, plus il devient difficile de les coordonner. Cela peut provoquer des problèmes de communication et mettre le projet en échec.\n\n\n\n\n\n\n\n",
+      "autoResize": false,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
