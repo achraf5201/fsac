@@ -22,7 +22,6 @@ public class main {
     public static void main (String[] args) {
 
         GClass car = new GClass();
-
         car.brand();
         car.model();
     }

@@ -1,3 +1,4 @@
+package td2;
 class Etudiant{
     String nom;
     int age;
